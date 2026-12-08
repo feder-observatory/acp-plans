@@ -12,5 +12,5 @@
 Gaia-DR3-1016132190708213504	09:06:48	+50:00:16
 ; Quit time is in UTC, and was based on alt/HA/daylight/baseline constraints. Edit as needed.
 
-#quitat 12:30
-#chain calibration.txt
+#quitat 8:15
+#chain ey_uma.txt

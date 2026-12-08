@@ -13,4 +13,4 @@ NGC 7331	22:37:04.0506048	34:24:56.80008
 
 
 #quitat 4:45
-#chain ey_uma.txt
+#chain fang_star.txt

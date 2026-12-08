@@ -9,5 +9,5 @@
 #COUNT 1,1,20,1
 ey-uma	09:02:20.8	+49:49:09.3
 
-#quitat 8:00
-#chain fang_star.txt
+#quitat 12:30
+#chain calibration.txt
