@@ -1,0 +1,12 @@
+#autofocus
+#REPEAT 900
+#FILTER B,V,rp,ip
+#BINNING 1,1,1,1
+; Exposure time roughly estimated based on target V = 14.10
+#INTERVAL 120,60,60,60
+#count 1,1,1,1
+Gaia-DR3-1016132190708213504	09:06:48	+50:00:16
+; Quit time is in UTC, and was based on alt/HA/daylight/baseline constraints. Edit as needed.
+
+#quitat 5:00
+#chain ey_uma.txt
